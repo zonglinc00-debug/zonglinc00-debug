@@ -15,6 +15,11 @@ build and gets iterated from there.
   AI self-reference) from LLM replies by folding it into a collapsible
   background box instead of deleting it. Skill + deterministic detector +
   defensiveness scorer + browser extension, Chinese and English.
+- **[Character Consistency](https://github.com/zonglinc00-debug/character-consistency)** —
+  人物一致性/锁人术： keep the same person recognizable across AI images when
+  changing outfit, pose, or scene. Anchor set + character card +
+  role-separated references + single-variable iteration + drift rescue,
+  for web image tools, no LoRA training needed.
 - **[Afterlife BBS](https://github.com/zonglinc00-debug/afterlife-bbs)** — a
   slow bulletin-board kit for small communities: no algorithms, no ads, no
   follower counts. Built for Kiroween 2026.
