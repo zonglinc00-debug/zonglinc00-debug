@@ -1,0 +1,39 @@
+## Hi, I'm Zonglin
+
+Developer building with AI agents — agent tooling, onchain agents, and small
+software for communities. Most of what I ship starts as a hackathon or bounty
+build and gets iterated from there.
+
+### Selected projects
+
+- **[agent-skills](https://github.com/zonglinc00-debug/agent-skills)** — a
+  collection of `SKILL.md` playbooks for AI agent harnesses: X search via
+  Grok, visual design, Pollinations media generation, ENS, DeFi analysis,
+  LI.FI stablecoin swaps, x402 payments, and make.fun bounties.
+- **[Afterlife BBS](https://github.com/zonglinc00-debug/afterlife-bbs)** — a
+  slow bulletin-board kit for small communities: no algorithms, no ads, no
+  follower counts. Built for Kiroween 2026.
+- **[Horizon Arbiter](https://github.com/zonglinc00-debug/horizon-arbiter)** —
+  a read-only CEX-vs-DEX spread arbitrage agent on HSKSwap with a guarded
+  vault design; it observes and reports, it never trades on its own.
+- **[Draft Ledger](https://github.com/zonglinc00-debug/draft-ledger)** —
+  League of Legends macro scouting and draft management with Fearless Draft
+  support (Cloud9 x JetBrains Hackathon).
+- **[LocalPay Agent](https://github.com/zonglinc00-debug/celo-localpay-agent)** —
+  pay workers in their local stablecoin: USDT in, FX conversion, cNGN / IDRX /
+  wBRL out, on Celo.
+
+### Open source
+
+- Merged contribution to [Prisma ORM](https://github.com/prisma/prisma)
+  ([#31066](https://github.com/prisma/prisma/pull/31066)).
+- Working on RCS support in [microG GmsCore](https://github.com/microg/GmsCore)
+  in my fork — service skeleton, permission allowlist, and the Wire/gRPC
+  plumbing.
+
+### How I work
+
+- Agents prepare, humans sign: anything that moves money or sends a
+  transaction stops at a reviewable plan.
+- Small, verifiable increments over big rewrites; tests before submissions.
+- JavaScript/TypeScript and Python, mostly.
