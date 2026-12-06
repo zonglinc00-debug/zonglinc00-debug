@@ -15,6 +15,11 @@ build and gets iterated from there.
   AI self-reference) from LLM replies by folding it into a collapsible
   background box instead of deleting it. Skill + deterministic detector +
   defensiveness scorer + browser extension, Chinese and English.
+- **[汇报有据 Report With Receipts](https://github.com/zonglinc00-debug/huibao-youju)** —
+  evidence-chain workflow for Chinese workplace reports and resumes:
+  desensitize, fact inventory, outline, draft under hard bans (no unsourced
+  numbers, no empty verbs, no verb upgrades), then a check-only audit
+  round. Skill + zero-dependency draft checker.
 - **[Character Consistency](https://github.com/zonglinc00-debug/character-consistency)** —
   人物一致性/锁人术： keep the same person recognizable across AI images when
   changing outfit, pose, or scene. Anchor set + character card +
