@@ -15,6 +15,13 @@ build and gets iterated from there.
   AI self-reference) from LLM replies by folding it into a collapsible
   background box instead of deleting it. Skill + deterministic detector +
   defensiveness scorer + browser extension, Chinese and English.
+- **[Novel Canon Check](https://github.com/zonglinc00-debug/novel-canon-check)** —
+  小说一致性审计： pre-publish consistency audit for long-form fiction.
+  Canon ledger (characters, who-knows-what, foreshadowing, world rules) +
+  deterministic checker for dead characters acting, knowledge violations,
+  overdue foreshadowing, and skeleton-level AI tone. Checks, never
+  generates. Skill + templates + zero-dependency checker, Chinese and
+  English.
 - **[Skill Doctor](https://github.com/zonglinc00-debug/skill-doctor)** —
   Skill 体检： audits installed agent skills across Claude Code / Codex /
   Cursor for silent failures — descriptions that never trigger,
