@@ -15,6 +15,11 @@ build and gets iterated from there.
   AI self-reference) from LLM replies by folding it into a collapsible
   background box instead of deleting it. Skill + deterministic detector +
   defensiveness scorer + browser extension, Chinese and English.
+- **[Skill Doctor](https://github.com/zonglinc00-debug/skill-doctor)** —
+  Skill 体检： audits installed agent skills across Claude Code / Codex /
+  Cursor for silent failures — descriptions that never trigger,
+  listing-budget eviction, security red flags, cross-tool incompatibility.
+  Zero-dependency scanner + skill, Chinese and English.
 - **[汇报有据 Report With Receipts](https://github.com/zonglinc00-debug/huibao-youju)** —
   evidence-chain workflow for Chinese workplace reports and resumes:
   desensitize, fact inventory, outline, draft under hard bans (no unsourced
