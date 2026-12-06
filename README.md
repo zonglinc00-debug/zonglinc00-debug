@@ -10,6 +10,11 @@ build and gets iterated from there.
   collection of `SKILL.md` playbooks for AI agent harnesses: X search via
   Grok, visual design, Pollinations media generation, ENS, DeFi analysis,
   LI.FI stablecoin swaps, x402 payments, and make.fun bounties.
+- **[Anti-Defensive Writing Box](https://github.com/zonglinc00-debug/anti-defensive-writing-box)** —
+  removes defensive writing (hedge stacking, disclaimer filler, caveat tails,
+  AI self-reference) from LLM replies by folding it into a collapsible
+  background box instead of deleting it. Skill + deterministic detector +
+  defensiveness scorer + browser extension, Chinese and English.
 - **[Afterlife BBS](https://github.com/zonglinc00-debug/afterlife-bbs)** — a
   slow bulletin-board kit for small communities: no algorithms, no ads, no
   follower counts. Built for Kiroween 2026.
